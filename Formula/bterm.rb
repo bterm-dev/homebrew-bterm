@@ -7,17 +7,17 @@
 class Bterm < Formula
   desc "Remote-controlled terminal — daemon, CLI and TUI"
   homepage "https://bterm.dev"
-  version "0.11.3"
+  version "0.11.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/bterm-dev/bterm-releases/releases/download/v#{version}/bterm-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "80b45a6d6a81c4d0ef967d4a49b5bdc156f67570c0cbc610a160fee278a6af7e"
+      sha256 "e81cabc204e0217d4bf409245deb6eda5c05895cc571b16af1f09c79723dff6f"
     end
     on_intel do
       url "https://github.com/bterm-dev/bterm-releases/releases/download/v#{version}/bterm-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "6eadc9a639c31ef7b1cdc0f987a11e2b106d9af56ec5ffdcbbb9b81d7294ee53"
+      sha256 "84652e8a3232d4ab416347d574a31885081557d5acbd64beeb16b20d321a3828"
     end
   end
 
