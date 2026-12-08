@@ -4,8 +4,8 @@
 #
 # Updated by bterm-core/scripts/update-brew-formula.sh on each release.
 cask "bterm-app" do
-  version "0.11.6"
-  sha256 "d93a7d4d4855423643428a40e04d773be2488e08814fbe4f91da3293a2d48080"
+  version "0.12.0"
+  sha256 "2d098e00f8a8ebba5bbec913ac41a522964259fc3532839c23bd3722cc2d2d64"
 
   url "https://github.com/bterm-dev/bterm-releases/releases/download/v#{version}/bterm-#{version}-macos-universal.dmg"
   name "bterm"
